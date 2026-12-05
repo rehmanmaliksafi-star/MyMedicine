@@ -1,0 +1,16 @@
+# GitHub Linguist: treat Django templates and frontend assets as
+# documentation/vendored so Python shows as the main language.
+
+# Django HTML templates
+*.html linguist-documentation
+templates/** linguist-documentation
+
+# Frontend assets
+*.css linguist-vendored
+*.js linguist-vendored
+static/** linguist-vendored
+media/** linguist-vendored
+
+# Minified files
+*.min.css linguist-vendored
+*.min.js linguist-vendored
